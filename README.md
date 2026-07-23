@@ -10,7 +10,7 @@ The React application keeps imported data in the browser, maps inconsistent sour
 
 ## Product Demo
 
-**[Watch the Product Demo (~6 min 43 sec)](__DEMO_URL__)**
+**[Watch the Product Demo (~6 min 43 sec)](https://github.com/tejvirsingh93/voicebot-analytics-platform/releases/download/v1.0.0/Voicebot_Analytics_Demo.mp4)**
 
 The demo covers file import, dashboard navigation, funnel and dynamic analysis, call-log inspection, column mapping, and report export.
 
