@@ -1,0 +1,14 @@
+node_modules
+dist
+.vercel
+*.local
+.env
+.env.*
+.DS_Store
+__MACOSX
+*.orig
+*.rej
+firebase-debug.log
+npm-debug.log*
+
+.vercel
